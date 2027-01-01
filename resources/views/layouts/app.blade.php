@@ -11,13 +11,13 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
             <a class="navbar-brand" href="{{ route('home') }}">مطعمنا</a>
-            <a href="{{ route('products.index') }}" @class(['nav-link', 'active' => request()->routeIs('products.*')])>قائمة الطعام</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="menu">
                 <div class="navbar-nav">
                     <a href="{{ route('home') }}" @class(['nav-link', 'active' => request()->routeIs('home')])>الرئيسية</a>
+                    <a href="{{ route('products.index') }}" @class(['nav-link', 'active' => request()->routeIs('products.*')])>قائمة الطعام</a>
                     <a href="{{ route('about') }}" @class(['nav-link', 'active' => request()->routeIs('about')])>من نحن</a>
                     <a href="{{ route('contact') }}" @class(['nav-link', 'active' => request()->routeIs('contact')])>تواصل معنا</a>
                     <a href="{{ route('hours') }}" @class(['nav-link', 'active' => request()->routeIs('hours')])>أوقات الدوام</a>
